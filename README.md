@@ -15,7 +15,7 @@ it's reinforcement learning, so it plays, gets rewarded for the good stuff, gets
 
 | opponent | score | notes |
 |---|---|---|
-| LT4 | 2-0 | wasn't close; easy win |
+| LT4 ([video](https://www.youtube.com/watch?v=8wi3N8gxl2s)) | 2-0 | wasn't close; easy win |
 | LT3 | 1-2 | lost, but took a round |
 | HT3 | 0-2 | lost. still put up a fight |
 
